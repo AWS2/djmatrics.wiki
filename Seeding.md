@@ -1,6 +1,6 @@
 ## Seeding careers
 
-You can add a catalog o careers using a CSV file. Some samples can be found in `docs` folder.
+You can add a catalog of careers using a CSV file. Some samples can be found in `docs` folder.
 
 The `import_careers` command will import the indicated file in a new Term (it will ask you for the name):
 
