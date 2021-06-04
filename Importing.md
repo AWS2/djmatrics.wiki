@@ -18,7 +18,6 @@ The `import_enrolments` command will create and insert each enrolment represente
 ## Importing personal data
 Personal data can be imported via CSV file:
 
-The `import_enrolments` command will create and insert each enrolment represented in the CSV as a DB entry:
 ```
     (env) $ ./manage.py import_personal_data docs/dades_personals.csv
 ```
